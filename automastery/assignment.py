@@ -642,7 +642,7 @@ class MultiMasteryExamQuestion(ExamQuestion):
                 comment += "\n".join(missing_mastery_specs)
                 comment += "\n Thus, not yet eligible for Exceeds Mastery"
             new_outcome["rubric_assessment"][str(rubric_id)] = {"points": mastery_score}
-        logger.info(f"{student_name} new outcome: {new_outcome}")
+        logger.debug(f"{student_name} new outcome: {new_outcome}")
 
         if len(comment):
             new_outcome["comment"] = {"text_comment": comment}
