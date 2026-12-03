@@ -71,6 +71,42 @@
             "assignment_name": "Lab 7: Data representations"
         }
     ],
+    "53555": [
+        {
+            "assignment_id": 712755,
+            "criterion_id": "1795637165871",
+            "assignment_name": "Homework 6: Loops"
+        },
+        {
+            "assignment_id": 712653,
+            "criterion_id": "1793812902726",
+            "assignment_name": "Lab 10: Loops"
+        }
+    ],
+    "53556": [
+        {
+            "assignment_id": 713641,
+            "criterion_id": "1794797746348",
+            "assignment_name": "Homework 7: Role playing game (first half)"
+        },
+        {
+            "assignment_id": 713239,
+            "criterion_id": "1794358256669",
+            "assignment_name": "Lab 11: Defining our own classes"
+        }
+    ],
+    "53557": [
+        {
+            "assignment_id": 714348,
+            "criterion_id": "1795318993821",
+            "assignment_name": "Homework 8: Role-playing game (second half)"
+        },
+        {
+            "assignment_id": 714003,
+            "criterion_id": "1795016301216",
+            "assignment_name": "Lab 12: Inheritance"
+        }
+    ],
     "53551": [
         {
             "assignment_id": 708980,
@@ -83,13 +119,6 @@
             "assignment_id": 711248,
             "criterion_id": "1792593703434",
             "assignment_name": "Lab 8: Memory models"
-        }
-    ],
-    "53555": [
-        {
-            "assignment_id": 712653,
-            "criterion_id": "1793812902726",
-            "assignment_name": "Lab 10: Loops"
         }
     ]
 }
